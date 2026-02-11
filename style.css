@@ -1,0 +1,50 @@
+/* General Page Styling */
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to right, pink, lavender);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1 {
+  color: red;
+  font-size: 3em;
+  text-shadow: 2px 2px white;
+}
+p {
+  font-size: 1.2em;
+  color: #333;
+}
+
+/* Floating Hearts Animation */
+.heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: red;
+  transform: rotate(45deg);
+  animation: float 10s infinite;
+}
+.heart::before, .heart::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: red;
+  border-radius: 50%;
+}
+.heart::before { top: -10px; left: 0; }
+.heart::after { left: 10px; top: 0; }
+@keyframes float {
+  0% { bottom: -50px; opacity: 0; }
+  50% { opacity: 1; }
+  100% { bottom: 100%; opacity: 0; }
+}
+
+/* Photo Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex
